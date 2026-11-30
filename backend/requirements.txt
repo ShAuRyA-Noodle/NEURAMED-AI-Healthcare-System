@@ -16,7 +16,7 @@ Pillow
 opencv-python
 scikit-image
 numpy
-reportlab==5.1.0
+reportlab==5.1.2
 aiofiles
 websockets
 PyMuPDF
